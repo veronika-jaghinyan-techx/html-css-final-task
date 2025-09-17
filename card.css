@@ -1,0 +1,300 @@
+.card {
+	border-radius: var(--radius-sm);
+	box-shadow: var(--shadow-lg);
+	cursor: pointer;
+	transition: var(--transition);
+}
+
+.card:hover {
+	transform: translateY(-5px);
+}
+
+/* Feature card */
+
+.feature-card {
+	max-width: 380px;
+}
+
+.feature-card-image {
+	position: relative;
+}
+
+.feature-card-image img {
+	border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+	display: block;
+	height: 185px;
+	object-fit: cover;
+	object-position: left top;
+	width: 100%;
+}
+
+.feature-card-image .badge-container {
+	align-items: center;
+	display: flex;
+	gap: 10px;
+	left: 16px;
+	position: absolute;
+	top: 16px;
+}
+
+.feature-card-image .owner {
+	bottom: 16px;
+	cursor: pointer;
+	height: 40px;
+	position: absolute;
+	right: 16px;
+	width: 40px;
+}
+
+.feature-card-image .owner:hover {
+	transform: scale(1.1);
+}
+
+.feature-card-image .owner img {
+	height: 40px;
+	width: 40px;
+}
+
+.feature-card-info {
+	align-items: baseline;
+	display: grid;
+	grid-template-columns: 1fr 100px;
+	padding: 15px;
+}
+
+.feature-card-title {
+	font-size: var(--font-size-md);
+	font-weight: var(--font-weight-semibold);
+	padding-bottom: 2px;
+}
+
+.feature-card-subtitle {
+	color: var(--text-secondary);
+	font-size: var(--font-size-xs);
+}
+
+.feature-card-features {
+	align-items: center;
+	display: flex;
+	flex: 0;
+	gap: 10px;
+	margin-top: 15px;
+}
+
+.feature-card-features > div {
+	align-items: center;
+	color: var(--text-secondary);
+	display: flex;
+	flex: 0;
+	font-size: var(--font-size-xs);
+	gap: 2px;
+	justify-content: center;
+}
+
+.feature-card-location {
+	align-items: center;
+	color: var(--text-secondary);
+	display: flex;
+	font-size: var(--font-size-xs);
+	gap: var(--spacing-xs);
+	justify-content: flex-end;
+}
+
+.feature-card-location img {
+	height: 10px;
+	width: auto;
+}
+
+.feature-card-actions {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	padding: 15px;
+}
+
+.feature-card-price {
+	font-size: var(--font-size-md);
+	font-weight: var(--font-weight-semibold);
+}
+
+.feature-card-action-btns {
+	align-items: center;
+	display: flex;
+	gap: var(--spacing-xs);
+	justify-content: flex-end;
+}
+
+/* Event Card */
+
+.event-card {
+	max-width: 320px;
+}
+
+.event-card-image {
+	position: relative;
+}
+
+.event-card-image img {
+	border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+	display: block;
+	height: 229px;
+	object-fit: cover;
+	object-position: left top;
+	width: 100%;
+}
+
+.event-card-image .badge-container {
+	align-items: center;
+	display: flex;
+	gap: 10px;
+	left: 16px;
+	position: absolute;
+	top: 16px;
+}
+
+.event-card-date {
+	background-color: var(--primary);
+	border-radius: 3px;
+	color: var(--white);
+	display: flex;
+	flex-direction: column;
+	height: 57px;
+	justify-content: center;
+	position: absolute;
+	right: 16px;
+	text-align: center;
+	top: 0px;
+	width: 63px;
+}
+
+.event-card-date .date {
+	font-size: 1.375rem;
+}
+
+.event-card-date .month {
+	font-size: var(--font-size-md);
+}
+
+.event-card-info {
+	display: grid;
+	grid-template-columns: 1fr 100px;
+	padding: var(--spacing-sm);
+}
+
+.event-card-info-primary h3 {
+	font-size: 1rem;
+	font-weight: var(--font-weight-normal);
+	margin-bottom: 7px;
+}
+
+.event-card-info-primary .subtitle {
+	color: var(--text-secondary);
+	font-size: var(--font-size-xs);
+}
+
+.event-card-info-secondary {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-sm);
+}
+
+.event-card-action-btns {
+	align-items: center;
+	display: flex;
+	gap: var(--spacing-xs);
+	justify-content: flex-end;
+}
+
+.event-card-info-attendees {
+	align-items: center;
+	color: var(--primary);
+	display: flex;
+	font-size: var(--font-size-xs);
+	gap: ;
+	justify-content: flex-end;
+}
+
+.event-card-info-attendees img {
+	height: 11px;
+	width: 18px;
+}
+
+/* Network Card */
+
+.network-card {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	font-size: var(--font-size-md);
+	font-weight: var(--font-weight-medium);
+	gap: 14px;
+	justify-content: center;
+	text-align: center;
+}
+
+/* Listing Card */
+
+.listing-card,
+.listing-card-lg {
+	border-radius: 10px;
+	cursor: pointer;
+	position: relative;
+	transition: var(--transition);
+}
+
+.listing-card:hover,
+.listing-card-lg:hover {
+	transform: translateY(-2px);
+}
+
+.listing-card img,
+.listing-card-lg img {
+	border-radius: 10px;
+	display: block;
+}
+
+.listing-card img {
+	height: 250px;
+	width: 258px;
+}
+
+.listing-card-lg img {
+	height: 532px;
+	width: 500px;
+}
+
+.listing-card-text {
+	bottom: 16px;
+	left: 16px;
+	position: absolute;
+	z-index: 2;
+}
+
+.listing-card-text-lg {
+	z-index: 2;
+	width: calc(100% - var(--spacing-md) * 2);
+	position: absolute;
+	bottom: var(--spacing-md);
+	left: var(--spacing-md);
+}
+
+.listing-card-text-lg .listing-card-title {
+	font-size: var(--font-size-lg);
+	margin-bottom: var(--spacing-xs);
+}
+
+.listing-card-title {
+	color: var(--white);
+	font-size: 24px;
+	font-weight: var(--font-weight-semibold);
+	margin-bottom: var(--radius-sm);
+}
+
+.listing-card-subtitle {
+	color: var(--white);
+}
+
+.listing-card-subtitle span {
+	color: var(--primary);
+	font-weight: var(--font-weight-bold);
+}

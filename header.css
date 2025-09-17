@@ -1,0 +1,42 @@
+.header {
+	background: var(--background-dark);
+	position: sticky;
+	top: 0;
+	z-index: 3;
+}
+
+.header-nav {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	margin: auto;
+	max-width: 1424px;
+	padding: 10px var(--spacing-md);
+}
+
+.header-menu {
+	align-items: center;
+	display: flex;
+	gap: 52px;
+}
+
+.header-logo {
+	display: flex;
+}
+
+.header-menu-list {
+	display: flex;
+	gap: 24px;
+}
+
+.header-actions {
+	align-items: center;
+	display: flex;
+	gap: 24px;
+}
+
+.header a {
+	color: var(--white);
+	font-size: var(--font-size-base);
+	font-weight: var(--font-weight-medium);
+}

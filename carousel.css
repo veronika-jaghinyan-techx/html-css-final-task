@@ -1,0 +1,57 @@
+/* Carousel Indicators */
+
+.carousel-indicators {
+	align-items: center;
+	display: flex;
+	gap: 10px;
+	justify-content: center;
+	margin-top: var(--spacing-md);
+}
+
+.carousel-indicators.white li {
+	background-color: var(--white);
+}
+
+.carousel-indicators li {
+	background-color: var(--border);
+	border-radius: 50%;
+	cursor: pointer;
+	height: 11px;
+	width: 11px;
+}
+
+.carousel-indicators li.active {
+	background-color: transparent;
+	border: 2px solid var(--primary);
+}
+
+.carousel-indicators li:hover {
+	opacity: 0.8;
+}
+
+/* Carousel Slider Buttons */
+
+.left-slide-btn,
+.right-slide-btn {
+	height: var(--spacing-md);
+	padding: 0;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: var(--spacing-md);
+	z-index: 1;
+}
+
+.left-slide-btn img,
+.right-slide-btn img {
+	height: 16px;
+	width: auto;
+}
+
+.left-slide-btn {
+	left: -16px;
+}
+
+.right-slide-btn {
+	right: -16px;
+}

@@ -1,0 +1,18 @@
+.badge {
+	align-items: center;
+	border-radius: var(--radius-xs);
+	color: var(--white);
+	display: flex;
+	font-size: var(--font-size-xxs);
+	height: 21px;
+	justify-content: center;
+	width: 62px;
+}
+
+.badge-primary {
+	background-color: var(--primary);
+}
+
+.badge-secondary {
+	background-color: var(--secondary);
+}
