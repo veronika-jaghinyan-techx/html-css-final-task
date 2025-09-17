@@ -1,0 +1,180 @@
+/* Small devices (≤585px) */
+
+@media (max-width: 585px) {
+	.address-container {
+		background-image: url("assets/address/map-mobile.png");
+		background-position: center top;
+		height: 550px;
+	}
+}
+
+/* Small devices (≤767px) */
+
+@media (max-width: 767px) {
+	:root {
+		--font-size-xl: 1.75rem; /* 28px */
+		--font-size-lg: 1.375rem; /* 22px */
+	}
+
+	input {
+		font-size: var(--font-size-xs);
+	}
+
+	.btn-lg,
+	.btn-md {
+		height: 41px;
+		width: 41px;
+	}
+
+	.network-card {
+		font-size: var(--font-size-sm);
+	}
+
+	.search-form,
+	.address-form {
+		height: 54px;
+		padding: 7px;
+	}
+
+	.search-form input,
+	.address-form input {
+		font-size: var(--font-size-xs);
+		padding-left: 26px;
+		padding-right: 48px;
+	}
+
+	.search-form:before,
+	.address-form:before {
+		left: 10px;
+	}
+
+	.network-cards-container {
+		padding-top: 1rem;
+	}
+
+	.join-us-container {
+		flex-direction: column;
+		gap: 1.125rem;
+		padding: var(--spacing-md) var(--spacing-xs);
+	}
+
+	.join-us-content {
+		font-size: 1rem;
+		gap: 2px;
+	}
+
+	.join-us-logo {
+		height: 30px;
+		width: 60px;
+	}
+
+	.mobile-padding-xl {
+		padding-inline: var(--spacing-md);
+	}
+
+	.hidden-mobile {
+		display: none;
+	}
+}
+
+/* Medium devices (≤991px) */
+
+@media (max-width: 991px) {
+	.footer-social-links {
+		justify-content: flex-start;
+	}
+
+	.footer-content {
+		flex-direction: column;
+		gap: var(--spacing-lg);
+		max-width: 100%;
+	}
+
+	.footer-bottom {
+		font-size: var(--font-size-xs);
+	}
+
+	.header-menu-list,
+	.header-actions {
+		display: none;
+	}
+
+	.header-menu {
+		display: grid;
+		gap: 10px;
+		grid-template-columns: 26px 1fr;
+		width: 100%;
+	}
+
+	.header-logo {
+		justify-self: center;
+	}
+}
+
+/* Medium–Large devices (≤1024px) */
+
+@media (max-width: 1024px) {
+	.page-title {
+		text-align: center;
+	}
+
+	.section-title {
+		margin-bottom: var(--spacing-sm);
+	}
+
+	.search-form {
+		margin: auto;
+	}
+
+	.flex-col-md {
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.hero-img {
+		max-width: min(710px, 100%);
+		width: auto;
+	}
+
+	.section-container {
+		padding: var(--spacing-lg) 8px;
+	}
+
+	.pb-hidden-mobile-tablet {
+		padding-bottom: 0;
+	}
+}
+
+/* Large devices (≤1439.98px) */
+
+@media (max-width: 1439.98px) {
+	.desktop-only {
+		display: none;
+	}
+
+	.hidden-mobile-tablet {
+		display: none;
+	}
+
+	.px-hidden-mobile-tablet {
+		padding-inline: 0;
+	}
+
+	.overlay::after {
+		border-radius: 0px;
+	}
+}
+
+/* Min-width queries */
+
+@media (min-width: 991.98px) {
+	.btn.header-menu-toggle {
+		display: none;
+	}
+}
+
+@media (min-width: 1440px) {
+	.desktop-hidden {
+		display: none;
+	}
+}

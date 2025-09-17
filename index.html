@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Discover Houses for Sale | Reverifi</title>
+		<meta
+			name="description"
+			content="Explore a wide range of houses for sale with Reverifi. Find your dream home today!"
+		/>
+		<meta name="author" content="Reverifi" />
+		<meta
+			name="keywords"
+			content="Real Estate, Houses for Sale, Property Listings"
+		/>
+		<meta name="theme-color" content="#ffffff" />
+		<link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<header class="header">
+			<nav class="header-nav">
+				<div class="header-menu">
+					<button
+						class="btn btn-ghost header-menu-toggle"
+						aria-label="Open menu"
+					>
+						<img
+							src="assets/icons/menu.svg"
+							alt="menu"
+							width="24"
+							height="17"
+						/>
+					</button>
+					<a href="/" aria-label="Navigate to home" class="header-logo">
+						<img
+							src="assets/icons/logo.svg"
+							alt="Reverifi Logo"
+							width="120"
+							height="60"
+						/>
+					</a>
+					<ul class="header-menu-list">
+						<li><a href="#">How we Work</a></li>
+						<li><a href="#">Find an Agent</a></li>
+						<li><a href="#">Knowledge Center</a></li>
+					</ul>
+				</div>
+
+				<ul class="header-actions">
+					<li><a href="#">Sign In</a></li>
+					<li>
+						<a href="#" class="btn btn-primary btn-min-width">Join Now</a>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<main class="main-container">
+			<section>
+				<div
+					class="section-container container-lg flex-container flex-col-md gap-lg pb-hidden-mobile-tablet"
+				>
+					<div class="hero-section-text">
+						<h1 class="page-title">
+							Search our listings for your next purchase
+						</h1>
+						<form class="form-group search-form" role="search" action="#">
+							<label for="search-input" class="sr-only">Search listings</label>
+							<input
+								id="search-input"
+								type="search"
+								name="search"
+								placeholder="Enter City, neighborhood, ZIP, or address"
+							/>
+
+							<button
+								type="submit"
+								class="btn btn-primary btn-absolute btn-lg"
+								aria-label="Search listings"
+							>
+								<img
+									src="/assets/icons/search.svg"
+									alt=""
+									aria-hidden="true"
+									width="19"
+									height="19"
+								/>
+							</button>
+						</form>
+					</div>
+					<div>
+						<picture>
+							<!-- Desktop first (>= 768px) -->
+							<source
+								srcset="assets/pageHero/hero-img-desktop.webp"
+								media="(min-width: 768px)"
+								type="image/webp"
+							/>
+							<source
+								srcset="assets/pageHero/hero-img-desktop.png"
+								media="(min-width: 768px)"
+								type="image/png"
+							/>
+
+							<!-- Mobile (< 768px) -->
+							<source
+								srcset="assets/pageHero/hero-img-mobile.webp"
+								media="(max-width: 767px)"
+								type="image/webp"
+							/>
+							<source
+								srcset="assets/pageHero/hero-img-mobile.png"
+								media="(max-width: 767px)"
+								type="image/png"
+							/>
+
+							<!-- Fallback for browsers that don’t support <picture> -->
+							<img
+								src="assets/pageHero/hero-img-mobile.png"
+								alt="Modern homes and apartments available for sale"
+								width="100%"
+								height="auto"
+								class="hero-img"
+							/>
+						</picture>
+					</div>
+				</div>
+			</section>
+			<section>
+				<div class="section-container container-sm">
+					<h2 class="section-title text-center">Our Featured Listing</h2>
+					<div class="flex-container gap-md">
+						<div class="card feature-card">
+							<div class="feature-card-image">
+								<img
+									src="assets/featuredListings/apt-1.png"
+									alt="Apartment#1 picture"
+									width="380"
+									height="185"
+								/>
+								<div class="badge-container">
+									<div class="badge badge-secondary">New</div>
+								</div>
+								<button
+									class="btn-ghost owner"
+									aria-label="Check owner listings"
+								>
+									<img
+										src="assets/featuredListings/owner.png"
+										alt="Owner"
+										width="40"
+										height="40"
+									/>
+								</button>
+							</div>
+							<div class="feature-card-info">
+								<div>
+									<h3 class="feature-card-title">Apartment#1</h3>
+									<div class="feature-card-subtitle">Bronx, NY 10459</div>
+									<div class="feature-card-features">
+										<div>
+											2
+											<img src="assets/icons/features/bed.svg" alt="Bedrooms" />
+										</div>
+										<div>
+											<img src="assets/icons/features/wifi.svg" alt="Wi-Fi" />
+										</div>
+										<div>
+											1
+											<img
+												src="assets/icons/features/bath.svg"
+												alt="Bathrooms"
+											/>
+										</div>
+										<div>
+											<img
+												src="assets/icons/features/ac.svg"
+												alt="Air Conditioner"
+											/>
+										</div>
+										<div>
+											<img src="assets/icons/features/bench.svg" alt="Bench" />
+										</div>
+									</div>
+								</div>
+
+								<div class="feature-card-location">
+									<img src="assets/icons/address-bold.svg" alt="Location" />
+									1.1km away
+								</div>
+							</div>
+							<hr />
+							<div class="feature-card-actions">
+								<div class="feature-card-price">$30,000</div>
+								<div class="feature-card-action-btns">
+									<button class="btn btn-icon">
+										<svg
+											width="16"
+											height="14"
+											viewBox="0 0 16 14"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="favorite-icon"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M11.3369 1C9.85458 1 8.5761 1.88493 7.99971 3.15363C7.42388 1.88493 6.14511 1 4.66351 1C2.64304 1 1 2.6437 1 4.66375C1 5.08987 1.07316 5.49853 1.2078 5.87944C1.361 6.31301 1.59322 6.70904 1.88762 7.0506C2.01315 7.19672 2.14951 7.33245 2.29672 7.45711L7.88431 13.0074C7.9187 13.0418 7.96348 13.059 8.00871 13.059C8.05434 13.059 8.09942 13.0418 8.13407 13.0074L13.9292 7.24977C14.3043 6.87258 14.5989 6.4157 14.7833 5.90577C14.9234 5.51785 15 5.09951 15 4.66375C15 2.6437 13.3565 1 11.3369 1Z"
+												stroke="#979797"
+											/>
+										</svg>
+									</button>
+									<button class="btn btn-icon">
+										<svg
+											width="13"
+											height="12"
+											viewBox="0 0 13 12"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="share-icon"
+										>
+											<path
+												opacity="0.501674"
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+												fill="#222"
+											/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="card feature-card hidden-mobile">
+							<div class="feature-card-image">
+								<img
+									src="assets/featuredListings/apt-2.png"
+									alt="Apartment#2 picture"
+									width="380"
+									height="185"
+								/>
+								<div class="badge-container">
+									<div class="badge badge-primary">Rent</div>
+								</div>
+								<button
+									class="btn-ghost owner"
+									aria-label="Check owner listings"
+								>
+									<img
+										src="assets/featuredListings/owner.png"
+										alt="Owner"
+										width="40"
+										height="40"
+									/>
+								</button>
+							</div>
+							<div class="feature-card-info">
+								<div>
+									<h3 class="feature-card-title">Apartment#1</h3>
+									<div class="feature-card-subtitle">Bronx, NY 10459</div>
+									<div class="feature-card-features">
+										<div>
+											2
+											<img src="assets/icons/features/bed.svg" alt="Bedrooms" />
+										</div>
+										<div>
+											<img src="assets/icons/features/wifi.svg" alt="Wi-Fi" />
+										</div>
+										<div>
+											1
+											<img
+												src="assets/icons/features/bath.svg"
+												alt="Bathrooms"
+											/>
+										</div>
+										<div>
+											<img
+												src="assets/icons/features/ac.svg"
+												alt="Air Conditioner"
+											/>
+										</div>
+										<div>
+											<img src="assets/icons/features/bench.svg" alt="Bench" />
+										</div>
+									</div>
+								</div>
+
+								<div class="feature-card-location">
+									<img src="assets/icons/address-bold.svg" alt="Location" />
+									1.1km away
+								</div>
+							</div>
+							<hr />
+							<div class="feature-card-actions">
+								<div class="feature-card-price">$123/Month</div>
+								<div class="feature-card-action-btns">
+									<button class="btn btn-icon">
+										<svg
+											width="16"
+											height="14"
+											viewBox="0 0 16 14"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="favorite-icon"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M11.3369 1C9.85458 1 8.5761 1.88493 7.99971 3.15363C7.42388 1.88493 6.14511 1 4.66351 1C2.64304 1 1 2.6437 1 4.66375C1 5.08987 1.07316 5.49853 1.2078 5.87944C1.361 6.31301 1.59322 6.70904 1.88762 7.0506C2.01315 7.19672 2.14951 7.33245 2.29672 7.45711L7.88431 13.0074C7.9187 13.0418 7.96348 13.059 8.00871 13.059C8.05434 13.059 8.09942 13.0418 8.13407 13.0074L13.9292 7.24977C14.3043 6.87258 14.5989 6.4157 14.7833 5.90577C14.9234 5.51785 15 5.09951 15 4.66375C15 2.6437 13.3565 1 11.3369 1Z"
+												stroke="#979797"
+											/>
+										</svg>
+									</button>
+									<button class="btn btn-icon">
+										<svg
+											width="13"
+											height="12"
+											viewBox="0 0 13 12"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="share-icon"
+										>
+											<path
+												opacity="0.501674"
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+												fill="#222"
+											/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+						<div class="card feature-card hidden-mobile-tablet">
+							<div class="feature-card-image">
+								<img
+									src="assets/featuredListings/apt-3.png"
+									alt="Apartment#3 picture"
+									width="380"
+									height="185"
+								/>
+								<div class="badge-container">
+									<div class="badge badge-secondary">New</div>
+									<div class="badge badge-primary">Sale</div>
+								</div>
+								<button
+									class="btn-ghost owner"
+									aria-label="Check owner listings"
+								>
+									<img
+										src="assets/featuredListings/owner.png"
+										alt="Owner"
+										width="40"
+										height="40"
+									/>
+								</button>
+							</div>
+							<div class="feature-card-info">
+								<div>
+									<h3 class="feature-card-title">Apartment#1</h3>
+									<div class="feature-card-subtitle">Bronx, NY 10459</div>
+									<div class="feature-card-features">
+										<div>
+											2
+											<img src="assets/icons/features/bed.svg" alt="Bedrooms" />
+										</div>
+										<div>
+											<img src="assets/icons/features/wifi.svg" alt="Wi-Fi" />
+										</div>
+										<div>
+											1
+											<img
+												src="assets/icons/features/bath.svg"
+												alt="Bathrooms"
+											/>
+										</div>
+										<div>
+											<img
+												src="assets/icons/features/ac.svg"
+												alt="Air Conditioner"
+											/>
+										</div>
+										<div>
+											<img src="assets/icons/features/bench.svg" alt="Bench" />
+										</div>
+									</div>
+								</div>
+
+								<div class="feature-card-location">
+									<img src="assets/icons/address-bold.svg" alt="Location" />
+									1.1km away
+								</div>
+							</div>
+							<hr />
+							<div class="feature-card-actions">
+								<div class="feature-card-price">$30,000</div>
+								<div class="feature-card-action-btns">
+									<button class="btn btn-icon">
+										<svg
+											width="16"
+											height="14"
+											viewBox="0 0 16 14"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="favorite-icon"
+										>
+											<path
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M11.3369 1C9.85458 1 8.5761 1.88493 7.99971 3.15363C7.42388 1.88493 6.14511 1 4.66351 1C2.64304 1 1 2.6437 1 4.66375C1 5.08987 1.07316 5.49853 1.2078 5.87944C1.361 6.31301 1.59322 6.70904 1.88762 7.0506C2.01315 7.19672 2.14951 7.33245 2.29672 7.45711L7.88431 13.0074C7.9187 13.0418 7.96348 13.059 8.00871 13.059C8.05434 13.059 8.09942 13.0418 8.13407 13.0074L13.9292 7.24977C14.3043 6.87258 14.5989 6.4157 14.7833 5.90577C14.9234 5.51785 15 5.09951 15 4.66375C15 2.6437 13.3565 1 11.3369 1Z"
+												stroke="#979797"
+											/>
+										</svg>
+									</button>
+									<button class="btn btn-icon">
+										<svg
+											width="13"
+											height="12"
+											viewBox="0 0 13 12"
+											fill="none"
+											xmlns="http://www.w3.org/2000/svg"
+											class="share-icon"
+										>
+											<path
+												opacity="0.501674"
+												fill-rule="evenodd"
+												clip-rule="evenodd"
+												d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+												fill="#222"
+											/>
+										</svg>
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<ol class="carousel-indicators">
+						<li class="active" tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+						<li tabindex="0" role="tab"></li>
+					</ol>
+				</div>
+			</section>
+			<section class="bg-alt">
+				<div class="section-container container-lg">
+					<h2 class="section-title text-center">Events</h2>
+					<div class="tabs">
+						<div
+							class="tab active"
+							tabindex="0"
+							role="tab"
+							aria-selected="true"
+						>
+							All
+						</div>
+						<div class="tab" tabindex="0" role="tab" aria-selected="false">
+							Upcoming
+						</div>
+						<div class="tab" tabindex="0" role="tab" aria-selected="false">
+							Past
+						</div>
+					</div>
+					<div class="flex-container gap-sm">
+						<div class="event-cards-wrapper">
+							<button
+								class="btn btn-primary left-slide-btn"
+								aria-label="Left slide"
+							>
+								<img
+									src="assets/icons/arrow-left-short.svg"
+									alt="left arrow"
+									width="10"
+									height="16"
+								/>
+							</button>
+							<div class="card event-card">
+								<div class="event-card-image">
+									<img
+										src="assets/events/event-1.png"
+										alt="Event 1 picture"
+										width="321"
+										height="229"
+									/>
+									<div class="badge-container">
+										<div class="badge badge-secondary">Personal</div>
+									</div>
+									<div class="event-card-date">
+										<span class="date">08</span> <span class="month">OCT</span>
+									</div>
+								</div>
+								<div class="event-card-info">
+									<div class="event-card-info-primary">
+										<h3>Lorem ipsum</h3>
+										<div class="subtitle">7:30 - 10:30PM @someplace</div>
+									</div>
+									<div class="event-card-info-secondary">
+										<div class="event-card-action-btns">
+											<button class="btn btn-ghost btn-sm">
+												<img
+													src="assets/icons/add.svg"
+													alt="Add"
+													width="24"
+													height="24"
+												/>
+											</button>
+											<button class="btn btn-icon">
+												<svg
+													width="13"
+													height="12"
+													viewBox="0 0 13 12"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+													class="share-icon"
+												>
+													<path
+														opacity="0.501674"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+														fill="#222"
+													/>
+												</svg>
+											</button>
+										</div>
+										<div class="event-card-info-attendees">
+											<img
+												src="assets/icons/people.svg"
+												alt="Event Attendees"
+												width="18"
+												height="11"
+											/>
+											182
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card event-card hidden-mobile">
+								<div class="event-card-image">
+									<img
+										src="assets/events/event-2.png"
+										alt="Event 2 picture"
+										width="321"
+										height="229"
+									/>
+									<div class="badge-container">
+										<div class="badge badge-secondary">Personal</div>
+									</div>
+									<div class="event-card-date">
+										<span class="date">08</span> <span class="month">OCT</span>
+									</div>
+								</div>
+								<div class="event-card-info">
+									<div class="event-card-info-primary">
+										<h3>Lorem ipsum</h3>
+										<div class="subtitle">7:30 - 10:30PM @someplace</div>
+									</div>
+									<div class="event-card-info-secondary">
+										<div class="event-card-action-btns">
+											<button class="btn btn-ghost btn-sm">
+												<img
+													src="assets/icons/add.svg"
+													alt="Add"
+													width="24"
+													height="24"
+												/>
+											</button>
+											<button class="btn btn-icon">
+												<svg
+													width="13"
+													height="12"
+													viewBox="0 0 13 12"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+													class="share-icon"
+												>
+													<path
+														opacity="0.501674"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+														fill="#222"
+													/>
+												</svg>
+											</button>
+										</div>
+										<div class="event-card-info-attendees">
+											<img
+												src="assets/icons/people.svg"
+												alt="Event Attendees"
+												width="18"
+												height="11"
+											/>
+											182
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card event-card hidden-mobile-tablet">
+								<div class="event-card-image">
+									<img
+										src="assets/events/event-3.png"
+										alt="Event 3 picture"
+										width="321"
+										height="229"
+									/>
+									<div class="badge-container">
+										<div class="badge badge-primary">Webinar</div>
+									</div>
+									<div class="event-card-date">
+										<span class="date">08</span> <span class="month">OCT</span>
+									</div>
+								</div>
+								<div class="event-card-info">
+									<div class="event-card-info-primary">
+										<h3>Lorem ipsum</h3>
+										<div class="subtitle">7:30 - 10:30PM @someplace</div>
+									</div>
+									<div class="event-card-info-secondary">
+										<div class="event-card-action-btns">
+											<button class="btn btn-ghost btn-sm">
+												<img
+													src="assets/icons/add.svg"
+													alt="Add"
+													width="24"
+													height="24"
+												/>
+											</button>
+											<button class="btn btn-icon">
+												<svg
+													width="13"
+													height="12"
+													viewBox="0 0 13 12"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+													class="share-icon"
+												>
+													<path
+														opacity="0.501674"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+														fill="#222"
+													/>
+												</svg>
+											</button>
+										</div>
+										<div class="event-card-info-attendees">
+											<img
+												src="assets/icons/people.svg"
+												alt="Event Attendees"
+												width="18"
+												height="11"
+											/>
+											182
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="card event-card hidden-mobile-tablet">
+								<div class="event-card-image">
+									<img
+										src="assets/events/event-4.png"
+										alt="Event 4 picture"
+										width="321"
+										height="229"
+									/>
+									<div class="badge-container">
+										<div class="badge badge-primary">Webinar</div>
+									</div>
+									<div class="event-card-date">
+										<span class="date">08</span> <span class="month">OCT</span>
+									</div>
+								</div>
+								<div class="event-card-info">
+									<div class="event-card-info-primary">
+										<h3>Lorem ipsum</h3>
+										<div class="subtitle">7:30 - 10:30PM @someplace</div>
+									</div>
+									<div class="event-card-info-secondary">
+										<div class="event-card-action-btns">
+											<button class="btn btn-ghost btn-sm">
+												<img
+													src="assets/icons/add.svg"
+													alt="Add"
+													width="24"
+													height="24"
+												/>
+											</button>
+											<button class="btn btn-icon">
+												<svg
+													width="13"
+													height="12"
+													viewBox="0 0 13 12"
+													fill="none"
+													xmlns="http://www.w3.org/2000/svg"
+													class="share-icon"
+												>
+													<path
+														opacity="0.501674"
+														fill-rule="evenodd"
+														clip-rule="evenodd"
+														d="M8.39926 2.21053C8.39926 0.995297 9.39456 0 10.6098 0C11.825 0 12.8203 0.995297 12.8203 2.21053C12.8203 3.42576 11.825 4.42105 10.6098 4.42105C9.92089 4.42105 9.32796 4.08191 8.92167 3.58347L5.13528 5.47759C5.14556 5.51836 5.15693 5.55876 5.16829 5.59913L5.16829 5.59914L5.16829 5.59914L5.16829 5.59915C5.20486 5.72914 5.24136 5.85886 5.24136 6C5.24136 6.14114 5.20486 6.27086 5.16829 6.40085L5.16829 6.40086L5.16829 6.40086L5.16829 6.40087C5.15693 6.44124 5.14556 6.48164 5.13528 6.52241L8.92167 8.41653C9.32796 7.91809 9.92089 7.57895 10.6098 7.57895C11.825 7.57895 12.8203 8.57424 12.8203 9.78947C12.8203 11.0047 11.825 12 10.6098 12C9.39456 12 8.39926 11.0047 8.39926 9.78947C8.39926 9.64833 8.43576 9.51861 8.47234 9.38862L8.47234 9.3886C8.4837 9.34823 8.49506 9.30783 8.50535 9.26706L4.71896 7.37294C4.31267 7.87139 3.71973 8.21053 3.03084 8.21053C1.81561 8.21053 0.820312 7.21523 0.820312 6C0.820312 4.78477 1.81561 3.78947 3.03084 3.78947C3.71973 3.78947 4.31267 4.12861 4.71896 4.62706L8.50535 2.73294C8.49506 2.69217 8.4837 2.65177 8.47234 2.61141L8.47234 2.61139L8.47233 2.61138L8.47233 2.61138C8.43576 2.48139 8.39926 2.35166 8.39926 2.21053ZM11.8729 2.21053C11.8729 1.50729 11.313 0.947368 10.6098 0.947368C9.90655 0.947368 9.34663 1.50729 9.34663 2.21053C9.34663 2.91376 9.90655 3.47368 10.6098 3.47368C11.313 3.47368 11.8729 2.91376 11.8729 2.21053ZM3.03084 4.73684C3.73407 4.73684 4.294 5.29677 4.294 6C4.294 6.70323 3.73407 7.26316 3.03084 7.26316C2.3276 7.26316 1.76768 6.70323 1.76768 6C1.76768 5.29677 2.3276 4.73684 3.03084 4.73684ZM11.8729 9.78947C11.8729 9.08624 11.313 8.52632 10.6098 8.52632C9.90655 8.52632 9.34663 9.08624 9.34663 9.78947C9.34663 10.4927 9.90655 11.0526 10.6098 11.0526C11.313 11.0526 11.8729 10.4927 11.8729 9.78947Z"
+														fill="#222"
+													/>
+												</svg>
+											</button>
+										</div>
+										<div class="event-card-info-attendees">
+											<img
+												src="assets/icons/people.svg"
+												alt="Event Attendees"
+												width="18"
+												height="11"
+											/>
+											182
+										</div>
+									</div>
+								</div>
+							</div>
+							<button
+								class="btn btn-primary right-slide-btn"
+								aria-label="Right slide"
+							>
+								<img
+									src="assets/icons/arrow-right-short.svg"
+									alt="right arrow"
+									width="10"
+									height="16"
+								/>
+							</button>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section>
+				<div class="section-container container-sm py-xl">
+					<div class="flex-container gap-md flex-col-md mobile-padding-xl">
+						<div class="network-content">
+							<h2 class="section-title network-title">
+								reverifi<span class="color-primary">+</span>
+							</h2>
+							<p class="network-description">
+								Search our network and find your supporting team to complete the
+								process
+							</p>
+							<button
+								class="btn btn-primary btn-min-width"
+								aria-label="See more"
+							>
+								See More
+							</button>
+						</div>
+						<div class="network-cards-wrapper">
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/attorney.svg"
+									alt="Attorney"
+									width="32"
+									height="28"
+								/>
+								Attorney
+							</div>
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/camera.svg"
+									alt="Photographer"
+									width="32"
+									height="28"
+								/>
+								Photographer
+							</div>
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/agent.svg"
+									alt="Agent"
+									width="32"
+									height="28"
+								/>
+								Agent
+							</div>
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/clean.svg"
+									alt="Cleaning Services"
+									width="32"
+									height="28"
+								/>
+								Cleaning Services
+							</div>
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/inspection.svg"
+									alt="Home Inspectors"
+									width="32"
+									height="28"
+								/>
+								Home Inspectors
+							</div>
+							<div class="network-card">
+								<img
+									src="assets/icons/reverifi/insurance.svg"
+									alt="Insurance Provider"
+									width="32"
+									height="28"
+								/>
+								Insurance Provider
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="bg-alt">
+				<div class="section-container container-xl desktop-only">
+					<h2 class="section-title text-center">Explore our Listings</h2>
+					<div class="listings-wrapper">
+						<div class="listing-card-lg item-span-2">
+							<img
+								src="assets/exploreListings/new-york.png"
+								alt="New York Listings"
+								width="500"
+								height="532"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text-lg">
+								<div class="listing-card-title">New York</div>
+								<div class="listing-card-subtitle"><span>2</span> Listings</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/california.png"
+								alt="California Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">California</div>
+								<div class="listing-card-subtitle">
+									<span>43</span> Listings
+								</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/florida.png"
+								alt="Florida Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">Florida</div>
+								<div class="listing-card-subtitle">
+									<span>23</span> Listings
+								</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/hawaii.png"
+								class="Hawaii Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">Hawaii</div>
+								<div class="listing-card-subtitle">
+									<span>53</span> Listings
+								</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/alaska.png"
+								class="Alaska Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">Alaska</div>
+								<div class="listing-card-subtitle"><span>5</span> Listings</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/new-jersey.png"
+								alt="New Jersey Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">New Jersey</div>
+								<div class="listing-card-subtitle">
+									<span>89</span> Listings
+								</div>
+							</div>
+						</div>
+						<div class="listing-card">
+							<img
+								src="assets/exploreListings/georgia.png"
+								alt="Georgia Listings"
+								width="258"
+								height="250"
+							/>
+							<div class="overlay"></div>
+							<div class="listing-card-text">
+								<div class="listing-card-title">Georgia</div>
+								<div class="listing-card-subtitle">
+									<span>17</span> Listings
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="section-container desktop-hidden mb-lg px-hidden-mobile-tablet">
+					<h2 class="section-title text-center">Explore our Listings</h2>
+					<div class="listing-background">
+						<div class="overlay"></div>
+						<picture>
+							<source
+								srcset="assets/exploreListings/new-york.webp"
+								type="image/webp"
+							/>
+							<source
+								srcset="assets/exploreListings/new-york.png"
+								type="image/png"
+							/>
+
+							<!-- Fallback for browsers that don’t support <picture> -->
+							<img
+								src="assets/exploreListings/new-york.png"
+								alt="Modern homes and apartments available for sale"
+								width="100%"
+								height="532"
+							/>
+						</picture>
+						<div class="listing-card-text-lg">
+							<div class="listing-card-title">New York</div>
+							<div class="listing-card-subtitle"><span>2</span> Listings</div>
+							<ol class="carousel-indicators white">
+								<li class="active" tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+								<li tabindex="0" role="tab"></li>
+							</ol>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section>
+				<div class="address-container">
+					<h2 class="section-title text-center">Claim your Address</h2>
+					<form class="form-group address-form" action="#">
+						<label for="address-input" class="sr-only">Claim address</label>
+						<input
+							id="address-input"
+							type="text"
+							name="address"
+							placeholder="Enter your Address"
+							autocomplete="street-address"
+						/>
+
+						<button
+							type="submit"
+							class="btn btn-primary btn-absolute btn-md"
+							aria-label="Claim"
+						>
+							<img
+								src="/assets/icons/arrow-right-long.svg"
+								alt=""
+								aria-hidden="true"
+							/>
+						</button>
+					</form>
+				</div>
+			</section>
+			<section class="bg-primary">
+				<div class="join-us-container">
+					<div class="join-us-content">
+						Start your real estate journey with
+						<img
+							src="assets/icons/logo-light.svg"
+							alt="Reverifi logo"
+							width="76"
+							height="38"
+							class="join-us-logo"
+						/>
+					</div>
+					<button class="btn btn-secondary btn-min-width">Join us</button>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+			<div class="footer-top">
+				<div class="footer-social-links">
+					<a
+						href="#"
+						aria-label="Visit our Facebook page"
+						target="_blank"
+						rel="noopener noreferrer"
+						><img
+							src="assets/icons/social/facebook.svg"
+							alt="Facebook"
+							width="30"
+							height="30"
+					/></a>
+					<a
+						href="#"
+						aria-label="Visit our Instagram page"
+						target="_blank"
+						rel="noopener noreferrer"
+						><img
+							src="assets/icons/social/instagram.svg"
+							alt="Instagram"
+							width="30"
+							height="30"
+					/></a>
+					<a
+						href="#"
+						aria-label="Visit our YouTube page"
+						target="_blank"
+						rel="noopener noreferrer"
+						><img
+							src="assets/icons/social/youtube.svg"
+							alt="YouTube"
+							width="30"
+							height="30"
+					/></a>
+					<a
+						href="#"
+						aria-label="Visit our LinkedIn page"
+						target="_blank"
+						rel="noopener noreferrer"
+						><img
+							src="assets/icons/social/linkedin.svg"
+							alt="LinkedIn"
+							width="30"
+							height="30"
+					/></a>
+				</div>
+				<div class="footer-content">
+					<section class="footer-section">
+						<h4>
+							<img src="assets/icons/logo.svg" alt="" width="120" height="60" />
+						</h4>
+						<ul class="footer-contact">
+							<li>
+								<img
+									src="assets/icons/contact/location.svg"
+									alt=""
+									width="20"
+									height="20"
+									aria-hidden="true"
+								/>
+								712-427-1242
+							</li>
+							<li>
+								<img
+									src="assets/icons/contact/email.svg"
+									alt=""
+									width="20"
+									height="20"
+									aria-hidden="true"
+								/>
+								<a
+									href="mailto:support@example.com"
+									aria-label="Send an email to support@example.com"
+									>support@example.com</a
+								>
+							</li>
+							<li>
+								<img
+									src="assets/icons/contact/phone.svg"
+									alt=""
+									width="20"
+									height="20"
+									aria-hidden="true"
+								/>
+								<a
+									href="tel:3197649876"
+									aria-label="Call Reverifi support at 319 764 9876"
+									>319-764-9876</a
+								>
+							</li>
+						</ul>
+					</section>
+					<section class="footer-section">
+						<h4>Helpful Links</h4>
+						<nav>
+							<ul>
+								<li><a href="#">Sign in</a></li>
+								<li><a href="#">Support</a></li>
+								<li><a href="#">FAQ&apos;s</a></li>
+							</ul>
+						</nav>
+					</section>
+					<section class="footer-section">
+						<h4>Company Links</h4>
+						<nav>
+							<ul>
+								<li><a href="#">About us</a></li>
+								<li><a href="#">Privacy</a></li>
+								<li><a href="#">Terms of use</a></li>
+								<li><a href="#">Accessibility</a></li>
+							</ul>
+						</nav>
+					</section>
+					<section class="footer-section">
+						<h4>Subscribe to our Newsletter</h4>
+						<form class="form-group input-bordered" action="#">
+							<label for="email-input" class="sr-only"
+								>Subscribe to Newsletter</label
+							>
+							<input
+								id="email-input"
+								type="email"
+								placeholder="Subscribe to our Newsletter"
+								name="email"
+								required
+								autocomplete="email"
+							/>
+							<button type="submit" class="btn btn-primary btn-absolute">
+								Subscribe
+							</button>
+						</form>
+					</section>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<p>Copyright &copy; 2021 Reverifi. All rights reserved</p>
+			</div>
+		</footer>
+	</body>
+</html>

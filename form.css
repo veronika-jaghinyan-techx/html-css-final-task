@@ -1,0 +1,59 @@
+.form-group {
+	background: var(--white);
+	border-radius: var(--radius-lg);
+	border: 1px solid transparent;
+	display: flex;
+	max-width: min(100%, 320px);
+	position: relative;
+	transition: var(--transition);
+}
+
+.form-group:has(input:focus) {
+	border-color: var(--border-primary);
+	box-shadow: var(--shadow-focus);
+}
+
+.input-bordered {
+	border: 1px solid var(--border-primary);
+}
+
+.search-form,
+.address-form {
+	box-shadow: var(--shadow-sm);
+	max-width: min(100%, 540px);
+	padding: 7px;
+}
+
+.search-form input,
+.address-form input {
+	padding-left: 50px;
+	padding-right: 70px;
+}
+
+.search-form button,
+.address-form button {
+	right: 7px;
+	top: 50%;
+	transform: translate(0, -50%);
+}
+
+.search-form::before,
+.address-form::before {
+	content: url("assets/icons/address-bold.svg");
+	height: 21px;
+	left: 24px;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 16px;
+}
+
+.search-form {
+	height: 70px;
+}
+
+.address-form {
+	margin: 0 auto;
+	height: 60px;
+	width: 400px;
+}

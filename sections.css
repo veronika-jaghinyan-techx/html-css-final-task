@@ -1,0 +1,145 @@
+.main-container {
+	flex: 1;
+	width: 100%;
+}
+
+.section-container {
+	margin: auto;
+	padding: var(--spacing-md);
+}
+
+.container-sm {
+	max-width: 1304px;
+}
+
+.container-lg {
+	max-width: 1424px;
+}
+
+.container-xl {
+	max-width: 1434px;
+}
+
+.flex-container {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	margin: auto;
+	position: relative;
+}
+
+.flex-container > div:not(.event-cards-wrapper) {
+	flex: 1;
+}
+
+/* Events Section */
+
+.event-cards-wrapper {
+	display: flex;
+	gap: var(--spacing-sm);
+	justify-content: center;
+	max-width: calc(100% - 32px);
+	position: relative;
+	width: fit-content;
+}
+
+/* Network Section */
+
+.network-cards-wrapper {
+	display: grid;
+	gap: var(--spacing-md);
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.network-title {
+	font-size: var(--font-size-lg);
+	font-weight: var(--font-weight-semibold);
+	margin-bottom: 0;
+}
+
+.network-title span {
+	color: var(--primary);
+	font-weight: var(--font-weight-bold);
+}
+
+.network-description {
+	color: var(--text-secondary);
+	font-size: var(--font-size-md);
+	margin-block: var(--spacing-sm) var(--spacing-md);
+	max-width: 500px;
+}
+
+/* Listings Section */
+
+.listings-wrapper {
+	display: grid;
+	gap: var(--spacing-md);
+	grid-template-columns: repeat(5, 1fr);
+}
+
+.item-span-2 {
+	grid-column: span 2;
+	grid-row: span 2;
+}
+
+.listing-background {
+	height: 532px;
+	position: relative;
+}
+
+.overlay::after {
+	background: rgba(0, 0, 0, 0.5);
+	border-radius: 10px;
+	content: "";
+	inset: 0;
+	position: absolute;
+	z-index: 1;
+}
+
+.listing-background img {
+	height: 100%;
+	object-fit: cover;
+	width: 100%;
+}
+
+/* Address Section */
+
+.address-container {
+	align-items: center;
+	background-color: #f6f6f6;
+	background-image: url("assets/address/map-desktop.png");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	border-top: 1px solid var(--border);
+	display: flex;
+	flex-direction: column;
+	height: 264px;
+	justify-content: center;
+	width: 100%;
+}
+
+/* Join Us Section */
+
+.join-us-container {
+	align-items: center;
+	color: var(--white);
+	display: flex;
+	font-size: 1.375rem;
+	font-weight: var(--font-weight-semibold);
+	justify-content: space-between;
+	margin: auto;
+	max-width: 1000px;
+	padding: 23px;
+}
+
+.join-us-content {
+	align-items: center;
+	display: flex;
+	gap: var(--spacing-xs);
+}
+
+.join-us-logo {
+	height: 38px;
+	width: 76px;
+}
